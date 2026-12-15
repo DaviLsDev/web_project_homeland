@@ -19,3 +19,32 @@
   font-weight: 400;
   line-height: 1.2;
 }
+@media (max-width: 1024px) {
+  .cover__title {
+    max-width: 530px;
+    margin: 0 auto;
+    font-size: 75px;
+    line-height: 1.05;
+  }
+
+  .cover__subtitle {
+    margin-top: 25px;
+  }
+}
+@media (max-width: 544px) {
+  .cover {
+    padding: 48px 16px 0;
+  }
+
+  .cover__title {
+    max-width: 228px;
+    font-size: 40px;
+    line-height: 1.1;
+  }
+
+  .cover__subtitle {
+    margin-top: 16px;
+    font-size: 16px;
+    line-height: 1.25;
+  }
+}

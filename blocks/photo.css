@@ -11,3 +11,19 @@
   height: auto;
   object-fit: cover;
 }
+
+@media (max-width: 1024px) {
+  .photo {
+    padding: 64px 24px 0;
+  }
+}
+
+@media (max-width: 544px) {
+  .photo {
+    padding: 40px 0 0;
+  }
+
+  .photo__image {
+    height: 200px;
+  }
+}

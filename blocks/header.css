@@ -9,3 +9,13 @@
   width: 254px;
   height: auto;
 }
+
+@media (max-width: 544px) {
+  .header {
+    padding-top: 24px;
+  }
+
+  .header__logo {
+    width: 189px;
+  }
+}
