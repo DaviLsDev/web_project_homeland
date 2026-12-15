@@ -9,12 +9,12 @@
   max-width: 840px;
   margin: 0;
   font-size: 48px;
-  font-weight: 700;
+  font-weight: 800;
   line-height: 1.15;
 }
 
 .about__quote {
-  max-width: 736px;
+  max-width: 620px;
   margin: 40px 0 0;
   padding: 0;
 }
@@ -35,8 +35,9 @@
 }
 
 .about__text {
-  max-width: 736px;
+  max-width: 620px;
   margin: 40px 0 0;
   font-size: 14px;
-  line-height: 1.8;
+  font-weight: 400;
+  line-height: 1.7;
 }
