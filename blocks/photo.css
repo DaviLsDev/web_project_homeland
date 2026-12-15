@@ -1,0 +1,13 @@
+.photo {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 984px;
+  padding: 64px 0 0;
+}
+
+.photo__image {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}

@@ -1,0 +1,42 @@
+.about {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 984px;
+  padding: 96px 0 0;
+}
+
+.about__title {
+  max-width: 840px;
+  margin: 0;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.about__quote {
+  max-width: 736px;
+  margin: 40px 0 0;
+  padding: 0;
+}
+
+.about__quote-text {
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.7;
+}
+
+.about__quote-author {
+  display: block;
+  margin: 8px 0 0;
+  font-size: 20px;
+  font-style: normal;
+  line-height: 1.7;
+  text-align: right;
+}
+
+.about__text {
+  max-width: 736px;
+  margin: 40px 0 0;
+  font-size: 14px;
+  line-height: 1.8;
+}
