@@ -2,42 +2,44 @@
   box-sizing: border-box;
   width: 100%;
   max-width: 984px;
-  padding: 96px 0 0;
+  padding: 92px 0 0;
 }
 
 .about__title {
-  max-width: 840px;
+  max-width: 830px;
   margin: 0;
-  font-size: 48px;
-  font-weight: 800;
-  line-height: 1.15;
+  font-size: 54px;
+  font-weight: 900;
+  line-height: 1.07;
 }
 
 .about__quote {
-  max-width: 620px;
+  max-width: 738px;
   margin: 40px 0 0;
   padding: 0;
 }
 
 .about__quote-text {
   margin: 0;
-  font-size: 20px;
-  line-height: 1.7;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.42;
 }
 
 .about__quote-author {
   display: block;
-  margin: 8px 0 0;
-  font-size: 20px;
+  margin: 10px 0 0;
+  font-size: 24px;
   font-style: normal;
-  line-height: 1.7;
+  font-weight: 400;
+  line-height: 1.42;
   text-align: right;
 }
 
 .about__text {
-  max-width: 620px;
-  margin: 40px 0 0;
-  font-size: 14px;
+  max-width: 722px;
+  margin: 32px 0 0;
+  font-size: 16px;
   font-weight: 400;
-  line-height: 1.7;
+  line-height: 1.63;
 }
